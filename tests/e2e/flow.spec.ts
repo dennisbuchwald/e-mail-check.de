@@ -32,7 +32,7 @@ test('start → mail → animation → result → steps → share', async ({ pag
 	await expect(page.locator('[data-todo].is-bad').first()).toBeVisible();
 	// Right after the own test: the setup offer, marked, with the problem type only.
 	const setup = page.locator('.rv-setup a').first();
-	await expect(setup).toHaveAttribute('href', /^https:\/\/buchwald\.digital\/kontakt\/\?utm_source=e-mail-check&utm_medium=ergebnis&utm_campaign=mail-setup&utm_content=[a-z-]+$/);
+	await expect(setup).toHaveAttribute('href', /^https:\/\/buchwald\.digital\/mail-zustellung\/\?utm_source=e-mail-check&utm_medium=ergebnis&utm_campaign=mail-setup&utm_content=[a-z-]+$/);
 	await expect(setup).toHaveAttribute('rel', 'noopener');
 	await expect(page.locator('.rv-setup').first()).toContainText('Angebot von buchwald.digital');
 	// No start page sections in result mode.
