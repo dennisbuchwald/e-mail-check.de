@@ -1,4 +1,4 @@
-FROM alpine:3.22@sha256:5291449c3df73caf6ed85e649dec1b9e818b39a5d8c871e97afc13e9cd5e8fa8
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 RUN apk add --no-cache unbound
 COPY unbound.conf /etc/unbound/unbound.conf
 EXPOSE 53/udp 53/tcp
