@@ -5,6 +5,11 @@ export const SITE = {
 	url: 'https://e-mail-check.de',
 	owner: 'Dennis Buchwald',
 	ownerUrl: 'https://dennisbuchwald.de',
+	/** Owner's businesses, linked in the footer. */
+	companies: [
+		{ name: 'buchwald.digital', url: 'https://buchwald.digital' },
+		{ name: 'dbw media', url: 'https://dbw-media.de' },
+	],
 	/** "Lass es einrichten" target: buchwald.digital, the mail and IT service of the owner. {check} = kind of problem (utm_content). Never personal data in the URL. */
 	setupUrl: 'https://buchwald.digital/mail-zustellung/?utm_source=e-mail-check&utm_medium=ergebnis&utm_campaign=mail-setup&utm_content={check}',
 	/** Same service, linked from the Google Workspace guides. */
